@@ -19,6 +19,8 @@ Represents as a light
 ### Camera
 Represents a camera
 
+***
+
 组件可以使用或更改transform的变换. 在创建组件后, 你需要用`transform.AddComponent(component);`来将组件绑定到变换上, 这会调用`Component.Enable();`一次, 并在后面的每一帧中调用一次`Component.Update(float);`. 你可以调用`transform.RemoveComponent(toRemove);`来将组件从变换上解除.
 
 ### CameraMovement
